@@ -1,0 +1,17 @@
+# <type>: <short summary (imperative, ≤ 72 chars)>
+
+#
+
+# Types: feat, fix, chore, refactor, docs, test, style
+
+#
+
+# What does this commit do?
+
+# Why is this change needed?
+
+#
+
+# Example:
+
+# feat: send price drop alerts via email
